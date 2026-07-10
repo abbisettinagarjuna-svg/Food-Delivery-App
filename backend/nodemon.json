@@ -1,0 +1,13 @@
+{
+  "watch": [
+    "server.js",
+    "routes/",
+    "models/",
+    "middleware/",
+    "config/"
+  ],
+  "ignore": [
+    "data/",
+    "node_modules/"
+  ]
+}
